@@ -1,0 +1,1 @@
+### Join the public bot testing discord for the bot! https://discord.gg/F2UTd6H
